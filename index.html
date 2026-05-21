@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Citadel National Bank — Secure Digital Banking</title>
+    <meta name="description" content="Citadel National Bank - India's most secure digital banking platform. Protected by AES-256 encryption, bcrypt hashing, 2FA OTP, RBAC, and comprehensive audit logging.">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <!-- Scrolling RBI Ticker -->
+    <div class="ticker-bar" id="ticker-bar">
+        <div class="ticker-label">📢 NOTICE</div>
+        <div class="ticker-scroll">
+            <span><strong>RBI Advisory:</strong> Never share your OTP, PIN, or password with anyone, including bank officials.</span>
+            <span><strong>DICGC:</strong> Deposits up to ₹5,00,000 are insured under DICGC Act, 1961.</span>
+            <span><strong>KYC Reminder:</strong> Complete your periodic KYC update to avoid account restrictions. Visit nearest branch.</span>
+            <span><strong>Cyber Alert:</strong> Beware of phishing emails and SMS. Citadel Bank never asks for credentials via email.</span>
+            <span><strong>UPI Safety:</strong> Always verify payee details before authorizing UPI transactions.</span>
+            <span><strong>RBI Advisory:</strong> Never share your OTP, PIN, or password with anyone, including bank officials.</span>
+            <span><strong>DICGC:</strong> Deposits up to ₹5,00,000 are insured under DICGC Act, 1961.</span>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <a href="#" class="navbar-brand" onclick="navigate('landing')">
+            <div class="logo-icon">🏦</div>
+            <span>Citadel National Bank</span>
+        </a>
+        <div class="navbar-nav" id="nav-links"></div>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main id="app"></main>
+
+    <!-- Banking Footer -->
+    <footer class="bank-footer" id="footer">
+        <div class="footer-inner">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Citadel National Bank</h4>
+                    <p>Licensed by the Reserve Bank of India under Banking Regulation Act, 1949. CIN: U65920MH2024PLC123456</p>
+                    <div class="footer-badges">
+                        <span class="footer-badge">🛡️ RBI Regulated</span>
+                        <span class="footer-badge">🔒 256-bit SSL</span>
+                        <span class="footer-badge">✅ DICGC Insured</span>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Security Standards</h4>
+                    <ul>
+                        <li>🔐 AES-256 Encryption (Data at Rest)</li>
+                        <li>🔑 bcrypt Password Hashing</li>
+                        <li>📱 Two-Factor OTP Authentication</li>
+                        <li>🛡️ CSRF Token Protection</li>
+                        <li>🚫 SQL Injection Prevention</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Policies</h4>
+                    <ul>
+                        <li>Privacy Policy</li>
+                        <li>Terms & Conditions</li>
+                        <li>Fair Practice Code</li>
+                        <li>Grievance Redressal</li>
+                        <li>Banking Ombudsman</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Customer Awareness</h4>
+                    <ul>
+                        <li>⚠️ Never share OTP with anyone</li>
+                        <li>⚠️ Report fraud: 1800-XXX-XXXX</li>
+                        <li>⚠️ Verify URLs before login</li>
+                        <li>⚠️ Check for 🔒 in address bar</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="footer-divider">
+            <p class="footer-bottom">© 2024 Citadel National Bank. All rights reserved. | IFSC: CTNB0000001 | SWIFT: CTNBINBB | Member: NPCI, RTGS, NEFT, IMPS</p>
+        </div>
+    </footer>
+
+    <!-- Flash Message Container -->
+    <div class="flash-container" id="flash-container"></div>
+
+    <script type="module" src="/main.js"></script>
+</body>
+</html>
